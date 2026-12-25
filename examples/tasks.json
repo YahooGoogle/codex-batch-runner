@@ -1,0 +1,12 @@
+[
+  {
+    "task_id": "001",
+    "prompt": "Explain the purpose of a unit test in one sentence.",
+    "topic": "unit testing"
+  },
+  {
+    "task_id": "002",
+    "prompt": "Give one example of a useful code review comment.",
+    "topic": "code review"
+  }
+]

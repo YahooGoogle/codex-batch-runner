@@ -1,0 +1,2 @@
+Explain the purpose of a unit test in one sentence.
+Give one example of a useful code review comment.

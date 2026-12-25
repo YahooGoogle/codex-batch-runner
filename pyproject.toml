@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batch-task"
+version = "0.1.0"
+description = "Run and resume Codex tasks from Excel, CSV, JSON, text and prompt folders"
+license = {file = "LICENSE"}
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.scripts]
+batch-task = "batch_task.runner:main"
+
+[tool.setuptools.packages.find]
+where = ["source"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

@@ -1,0 +1,41 @@
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local editor and operating system files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+~$*
+Thumbs.db
+.DS_Store
+
+# Local workbooks and generated run data
+/input/*
+!/input/.gitkeep
+/output/*
+!/output/.gitkeep
+
+/config/prompt_defaults.json
+*.db
+*.db-*
+*.log
+*.pem
+*.key

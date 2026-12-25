@@ -1,0 +1,1 @@
+{"prompt_template":"../examples/template.md","variables":{"language":"English"},"execution":{"max_workers":3}}
