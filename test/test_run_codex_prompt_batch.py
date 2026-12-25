@@ -2,6 +2,7 @@ import contextlib
 import io
 import json
 import sys
+import sysconfig
 import subprocess
 import tempfile
 import unittest
@@ -545,7 +546,7 @@ class ProjectLayoutTests(unittest.TestCase):
 
     def test_all_entrypoints_from_another_working_directory(self):
         executable = Path(sys.executable)
-        console = executable.parent / ("batch-task.exe" if sys.platform == "win32" else "batch-task")
+        console = Path(sysconfig.get_path("scripts")) / ("batch-task.exe" if sys.platform == "win32" else "batch-task")
         commands = [
             [str(executable), str(batch.PROJECT_ROOT / "run_codex_prompt_batch.py")],
             [str(executable), "-m", "batch_task"],
